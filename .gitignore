@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+.env
+.venv/
+
+# Data artifacts
+*.parquet
+.tmp_parquet/
+
+# OS
+.DS_Store
